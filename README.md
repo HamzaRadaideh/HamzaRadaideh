@@ -41,6 +41,10 @@ I'm a Computer Science graduate from Jordan University of Science and Technology
 - Built web application features using ASP.NET and JavaScript
 - Implemented responsive UIs and backend logic
 
+** Data Science Intern** @ Shai *(May 2024 - august 2024)*
+- trained in advance machine learning and deep learning techniques.
+- Skills in python development and machine learning and Ai
+
 ### 🛠️ Tech Stack
 
 #### Languages
