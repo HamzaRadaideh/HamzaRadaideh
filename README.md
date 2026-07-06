@@ -163,18 +163,6 @@ I'm a software engineer with **3+ years of professional experience in AI and dat
 
 ---
 
-## Let's Connect
-
-I'm open to collaborating on AI engineering, full stack products, RAG systems, agentic platforms, and scalable software projects.
-
-<p align="center">
-  <a href="https://hamzaradaideh.com/">🌐 Portfolio</a> •
-  <a href="https://www.linkedin.com/in/hamza-radaideh/">💼 LinkedIn</a> •
-  <a href="mailto:hjradaideh10@gmail.com">📧 Email</a>
-</p>
-
----
-
 <p align="center">
   <i>⚡ "Code is like humor. When you have to explain it, it's bad." — Cory House</i>
 </p>
@@ -189,10 +177,4 @@ I'm open to collaborating on AI engineering, full stack products, RAG systems, a
   <a href="https://hamzaradaideh.com/">🌐 Portfolio</a> •
   <a href="https://www.linkedin.com/in/hamza-radaideh/">💼 LinkedIn</a> •
   <a href="mailto:hjradaideh10@gmail.com">📧 Email</a>
-</p>
-
----
-
-<p align="center">
-  <i>⚡ "Code is like humor. When you have to explain it, it's bad." — Cory House</i>
 </p>
