@@ -155,28 +155,29 @@ I'm a software engineer with **3+ years of professional experience in AI and dat
 
 ---
 
-## GitHub Stats
+## GitHub Activity
 
 <div align="center">
-  <table>
-    <tr>
-      <td>
-        <img height="200em" src="https://github-readme-stats.vercel.app/api?username=HamzaRadaideh&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
-      </td>
-      <td>
-        <img height="200em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamzaRadaideh&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=HamzaRadaideh&theme=tokyo-night&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Activity Graph" />
 </div>
 
-<div align="center">
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=HamzaRadaideh&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+---
 
-<div align="center">
-  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=HamzaRadaideh&theme=tokyo-night&hide_border=true&custom_title=Contribution%20Graph" alt="GitHub Activity Graph" />
-</div>
+## Let's Connect
+
+I'm open to collaborating on AI engineering, full stack products, RAG systems, agentic platforms, and scalable software projects.
+
+<p align="center">
+  <a href="https://hamzaradaideh.com/">🌐 Portfolio</a> •
+  <a href="https://www.linkedin.com/in/hamza-radaideh/">💼 LinkedIn</a> •
+  <a href="mailto:hjradaideh10@gmail.com">📧 Email</a>
+</p>
+
+---
+
+<p align="center">
+  <i>⚡ "Code is like humor. When you have to explain it, it's bad." — Cory House</i>
+</p>
 
 ---
 
