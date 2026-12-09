@@ -1,10 +1,14 @@
 <p align="center">
-  <a href="https://hamzaradaideh.com"><img src="https://hamzaradaideh.com/opengraph-image.png" alt="Hamza Al-Radaideh · AI & Backend Engineer in Amman, Jordan" width="100%" /></a>
+  <a href="https://hamzaradaideh.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png" />
+      <img src="assets/banner-dark.png" alt="Hamza Al-Radaideh · I build systems that hold up in production · AI & Backend Engineer, Amman, Jordan" width="100%" />
+    </picture>
+  </a>
 </p>
 
 <h1 align="center">Hi, I'm Hamza Al-Radaideh 👋</h1>
-
-<h3 align="center">I build systems that <i>hold up in production</i>.</h3>
 
 <p align="center">
   AI & Backend Engineer in Amman, Jordan. Backend developer at <b>Fekra AI</b>. I design multi-agent pipelines and RAG,
