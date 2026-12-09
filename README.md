@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://hamzaradaideh.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png" />
-      <img src="assets/banner-dark.png" alt="Hamza Al-Radaideh · I build systems that hold up in production · AI & Backend Engineer, Amman, Jordan" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v2.png" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v2.png" />
+      <img src="assets/banner-dark-v2.png" alt="Hamza Al-Radaideh · I build systems that hold up in production · AI & Backend Engineer, Amman, Jordan" width="100%" />
     </picture>
   </a>
 </p>
