@@ -1,180 +1,130 @@
 <h1 align="center">Hi, I'm Hamza Al-Radaideh 👋</h1>
 
-<h3 align="center">AI Engineer & Full Stack Software Engineer</h3>
+<h3 align="center">AI & Backend Engineer · Amman, Jordan</h3>
 
 <p align="center">
-  I build intelligent systems, RAG pipelines, multi-agent workflows, GPU-backed inference services,
-  and scalable full stack web and mobile applications.
+  I build and ship production systems end to end: multi-agent LLM pipelines, RAG and OCR,
+  domain-driven microservices and payment integrations, and the GPU inference and cloud infrastructure behind them.
 </p>
 
 <p align="center">
-  <a href="https://hamzaradaideh.com" target="_blank">Portfolio</a> •
-  <a href="https://www.linkedin.com/in/hamza-radaideh/" target="_blank">LinkedIn</a> •
+  <a href="https://hamzaradaideh.com">Portfolio</a> •
+  <a href="https://linkedin.com/in/hamza-radaideh">LinkedIn</a> •
   <a href="mailto:hjradaideh10@gmail.com">Email</a> •
-  <a href="https://github.com/HamzaRadaideh/Resume/raw/main/Hamza%20CV.pdf" target="_blank">CV</a>
+  <a href="https://hamzaradaideh.com/cv">CV</a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HamzaRadaideh&label=Profile%20views&color=0e75b6&style=flat" alt="HamzaRadaideh" />
+  <img src="https://komarev.com/ghpvc/?username=HamzaRadaideh&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
 ---
 
-## About Me
+## About me
 
-I'm a software engineer with **3+ years of professional experience in AI and data science**, focused on designing and developing intelligent systems and AI-powered features inside scalable full stack web and mobile applications.
-
-- 🤖 Currently working as an **AI Engineer at Arizona Intelligent Solution**
-- 🧠 Building **multi-agent LLM pipelines**, **RAG workflows**, document classification, extraction, and validation systems
-- ⚙️ Experienced with **FastAPI**, **Python**, **Next.js**, **ASP.NET Core**, **Angular**, **Flutter**, and cloud-native deployment
-- 🚀 Comfortable across the stack: backend architecture, frontend delivery, vector search, inference infrastructure, databases, DevOps, and security
-- 🎓 Computer Science graduate from **Jordan University of Science and Technology**
-- 🏆 Reached the **Top 10% in IEEEXtreme 17.0**
-- 📫 Reach me at **[hjradaideh10@gmail.com](mailto:hjradaideh10@gmail.com)**
+- 💼 **Backend Developer at Fekra AI** (Fekra for Artificial Intelligence), since September 2026
+- 🤖 Before that, **AI Engineer at Arizona Intelligent Solutions**: multi-agent LLM pipelines, OCR, RAG and self-hosted models on GPUs
+- 🧠 Building **[Nestor](https://app.hamzaradaideh.com)**, a multilingual retrieval-augmented AI assistant, end to end
+- ⚙️ Hands-on with **FastAPI**, **Django**, **ASP.NET Core**, **Docker**, **vLLM** and **CI/CD**
+- 🎓 B.Sc. in Computer Science, **Jordan University of Science and Technology**
+- 🏆 **Top 10% in IEEEXtreme 17.0**
+- 📫 [hjradaideh10@gmail.com](mailto:hjradaideh10@gmail.com)
 
 ---
 
-## What I Work On
+## Experience
 
-- **AI Engineering:** RAG systems, agentic workflows, LLM orchestration, document AI, embeddings, reranking, and model integration
-- **Inference Infrastructure:** vLLM, embedding models, GPU-backed services, Docker, Paperspace, and production deployment
-- **Backend Systems:** FastAPI, ASP.NET Core, Spring Boot, PostgreSQL, Qdrant, MongoDB, authentication, APIs, and layered architecture
-- **Frontend & Mobile:** Next.js, React, Angular, Flutter, Tailwind CSS, real-time interfaces, dashboards, and responsive UI
-- **Product Delivery:** From architecture and implementation to deployment, monitoring, cost tracking, and user-facing polish
+### Backend Developer · Fekra for Artificial Intelligence (Fekra AI)
+**September 2026 – present · Amman, Jordan · Full-time, on-site**
 
----
+- Refactored a large monolithic codebase into simpler, domain-driven microservices
+- Integrated card payments, with 3-D Secure flows and billing
+- Enhanced the OCR behind the company's AI document workflows
+- Optimized services and handled code review, much of the DevOps, and on-call support in production
 
-## Professional Experience
+### Arizona Intelligent Solutions
+**December 2024 – September 2026 · Amman, Jordan** · [experience certificate](https://hamzaradaideh.com/cert/arizona-experience.pdf)
 
-### AI Engineer — Arizona Intelligent Solution  
-**Jan 2025 – Present | Amman, Jordan**
+**AI Engineer** · full-time, hybrid · June 2025 – September 2026
+- Designed and deployed multi-agent LLM pipelines (LangGraph, LangChain, FastAPI) that classify, extract and validate information from documents, and handled code review for the team
+- Built the OCR and data pipelines that turn scanned documents into structured data for the agents
+- Built a RAG pipeline with embeddings and vector search, traced end to end with LangFuse
+- Ran the MLOps: self-hosted LLMs and embedding models with vLLM on GPUs, in Docker
+- Handled DevOps and on-call for the platform, from containerized deployments to keeping services running
 
-- Designed and deployed **multi-agent LLM pipelines** using **FastAPI/Python** for document classification, extraction, validation, and retrieval-augmented workflows
-- Integrated **OpenRouter-based agents** with **Qdrant vector search** for intelligent document processing
-- Built and maintained **GPU-backed inference infrastructure** using **vLLM**, embedding models, Docker, and Paperspace
-- Implemented supporting **Next.js frontend** features for end-to-end AI product delivery
+**Software Engineer** · full-time, remote · January 2025 – June 2025
+- Built full-stack features for a digital platform, with ASP.NET Core APIs and a web frontend
+- Wrote layered, clean-code services that later phases built on
 
-### Full Stack Developer Intern — Dinarak  
-**Jul 2024 – Oct 2024 | Amman, Jordan**
+**Software Engineer intern** · remote · December 2024 – January 2025
+- Learned Clean Code and Clean Architecture, applying them to ASP.NET Core Web APIs with Angular frontends
 
-- Assisted in building and maintaining **ASP.NET Core Web APIs** with **Microsoft SQL Server** backends
-- Developed and improved **Angular** frontend features and responsive user interfaces
-- Implemented backend features, API integrations, and bug fixes
+### Software Developer intern · Dinarak
+**July 2024 – October 2024 · Amman, Jordan · On-site**
 
-### Data Science Training — Sharing Artificial Intelligence  
-**May 2024 – Aug 2024**
+- Built and maintained ASP.NET Core MVC web applications on SQL Server, with responsive jQuery interfaces
+- Completed the company's fintech-focused training in developing ASP.NET Core web applications ([certificate](https://hamzaradaideh.com/cert/TrainingDinarak.pdf))
 
-- Trained in machine learning, deep learning, Python development, and applied AI workflows
-- Worked with core data science libraries and AI/ML development practices
-
----
-
-## Featured Projects
-
-### Nestor — Retrieval-Augmented AI Assistant  
-**[app.hamzaradaideh.com](https://app.hamzaradaideh.com)**
-
-- Designed and shipped a production **RAG pipeline** with multimodal embeddings, vector search, contextual reranking, async ingestion, and streaming LLM inference
-- Architected a **FastAPI backend** with layered service/repository structure and multi-method authentication using email OTP and OAuth 2.0
-- Hardened authentication and security with hashed tokens, HSTS, Cloudflare Turnstile, consent management, and analytics
-- Deployed the full stack using **Next.js**, **Cloudflare**, **Oracle Cloud**, **PostgreSQL**, **MinIO**, **Qdrant**, and **Caddy**
-
-### Agentic Platform — Arizona Intelligent Solution
-
-- Designed a RAG pipeline with embeddings, vector search, and contextual reranking
-- Built agentic workflows that orchestrate multiple specialized agents to complete document-processing tasks
-- Fine-tuned a YOLO model for signature detection and comparison
-- **Technologies:** Python, FastAPI, LangChain, LangGraph, LangFuse, QdrantDB, PostgreSQL, Docker
-
-### Orbit — Social Media Platform  
-**[orbit.hamzaradaideh.com](https://orbit.hamzaradaideh.com)**
-
-- Built real-time chat using **WebSockets**
-- Implemented full video and audio calling using **WebRTC**
-- Developed a modern full stack social platform with **TypeScript**, **React**, **Next.js**, **Tailwind CSS**, **Python**, **FastAPI**, and **PostgreSQL**
+### Earlier training
+- **Data Scientist intern, SHAI For AI** (May – August 2024): 120 hours of Python, machine learning, deep learning and data analysis ([certificate](https://hamzaradaideh.com/cert/shai.pdf))
+- **Frontend Developer intern, Tuned Applications** (February – June 2024): 80 hours of Flutter mobile development ([certificate](https://hamzaradaideh.com/cert/flutter.pdf))
 
 ---
 
-## Tech Stack
+## Featured project
 
-### Languages
+### Nestor · multilingual retrieval-augmented AI assistant
+**Live at [app.hamzaradaideh.com](https://app.hamzaradaideh.com)** · [case study](https://hamzaradaideh.com/work/nestor)
+
+- Threaded chat over your documents, images and earlier conversations, with streaming answers (SSE) and a tool-calling agent loop (web search, open URL, stock quotes, calculator, knowledge and source lookup)
+- Three-tier retrieval (thread, user, global) on **PostgreSQL + pgvector**, merged with weighted Reciprocal Rank Fusion; a background job summarizes inactive threads and promotes their knowledge
+- **Voyage AI** multimodal embeddings; Qwen models on **Groq** with **NVIDIA NIM** as a second provider, each behind a circuit breaker
+- Layered **FastAPI** backend (80 endpoints, 43 migrations) with email OTP, Google and GitHub OAuth 2.0, two-factor auth, hashed tokens and Cloudflare Turnstile; usage and cost analytics
+- **Next.js** frontend on Cloudflare (English and Arabic); backend in Docker behind Caddy on Oracle Cloud ARM, deployed by GitHub Actions
+
+---
+
+## Tech stack
+
+**AI / LLM:** OpenAI, Claude, Gemini, Llama, Qwen · LangGraph, LangChain, CrewAI, MCP · RAG, Voyage AI · Hugging Face Transformers, vLLM, Ollama, Groq, NVIDIA NIM, OpenRouter · n8n
+
+**ML, vision & data:** PyTorch, scikit-learn, OpenCV, YOLO, Tesseract, PaddleOCR, Pandas, NumPy
+
+**Backend:** Python, FastAPI, Django, SQLAlchemy, Alembic · C#, ASP.NET Core, Entity Framework · Node.js, Express · REST APIs, microservices, domain-driven design
+
+**Data & messaging:** PostgreSQL (pgvector), SQL Server, MongoDB, Redis, Qdrant, Elasticsearch · Celery, Kafka, WebSockets, SSE
+
+**Frontend & mobile:** TypeScript, Next.js, React, Angular, Tailwind CSS, Flutter
+
+**Cloud & DevOps:** Docker, Kubernetes, Terraform, Linux, Nginx, Caddy, GitHub Actions · Cloudflare, Oracle Cloud, Huawei Cloud, Paperspace · Prometheus, Grafana, Loki
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-
-### AI / ML
-
-![RAG](https://img.shields.io/badge/RAG-111827?style=flat-square)
-![LLM Agents](https://img.shields.io/badge/LLM%20Agents-111827?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-111827?style=flat-square)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-
-### Backend
-
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-5C2D91?style=flat-square&logo=.net&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
-
-### Frontend & Mobile
-
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-
-### Databases, Search & Infrastructure
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
 ---
 
-## Education & Certifications
+## Education & recognition
 
-- **B.Sc. in Computer Science** — Jordan University of Science and Technology
-- **Data Science Training** — Sharing Artificial Intelligence
-- **Modern Web Development with TypeScript & React**
-- **Developing ASP.NET Core Web Applications**
+- **B.Sc. in Computer Science**, Jordan University of Science and Technology (2020 – 2024)
+- **IEEEXtreme 17.0, Top 10%** (IEEE, 2023) · [certificate](https://hamzaradaideh.com/cert/IEEE_Extreme.pdf)
+- **Modern Web Development with TypeScript & React**, Al-Balqa' Applied University, 16-hour workshop (2023) · [certificate](https://hamzaradaideh.com/cert/react.pdf)
 
 ---
 
-## GitHub Activity
+## GitHub activity
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=HamzaRadaideh&theme=tokyo-night&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Activity Graph" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=HamzaRadaideh&theme=tokyo-night&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
 </div>
-
----
-
-<p align="center">
-  <i>⚡ "Code is like humor. When you have to explain it, it's bad." — Cory House</i>
-</p>
-
----
-
-## Let's Connect
-
-I'm open to collaborating on AI engineering, full stack products, RAG systems, agentic platforms, and scalable software projects.
-
-<p align="center">
-  <a href="https://hamzaradaideh.com/">🌐 Portfolio</a> •
-  <a href="https://www.linkedin.com/in/hamza-radaideh/">💼 LinkedIn</a> •
-  <a href="mailto:hjradaideh10@gmail.com">📧 Email</a>
-</p>
